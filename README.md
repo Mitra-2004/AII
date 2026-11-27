@@ -1,0 +1,9 @@
+# Artificial Intelligence lab
+
+## Vacuum cleaner reflex agent
+
+Run `python p1.py` with Python 3. No third-party dependencies are needed for this example.
+
+The initial state has two dirty rooms, A and B, and the agent starts in A. The agent sucks dirt when its current room is dirty; otherwise it moves to the other room. The expected action sequence is SUCK in A, move right, SUCK in B. Both rooms then become clean and the script terminates.
+
+The environment is deterministic and static. The action selection is reflex-based, but the termination check directly inspects both rooms, so it assumes global state access for stopping. Rationality here depends on a performance measure favoring clean rooms and avoiding unnecessary movement; this demonstration does not model energy, new dirt, or sensor noise.
