@@ -7,3 +7,7 @@ Run `python p1.py` with Python 3. No third-party dependencies are needed for thi
 The initial state has two dirty rooms, A and B, and the agent starts in A. The agent sucks dirt when its current room is dirty; otherwise it moves to the other room. The expected action sequence is SUCK in A, move right, SUCK in B. Both rooms then become clean and the script terminates.
 
 The environment is deterministic and static. The action selection is reflex-based, but the termination check directly inspects both rooms, so it assumes global state access for stopping. Rationality here depends on a performance measure favoring clean rooms and avoiding unnecessary movement; this demonstration does not model energy, new dirt, or sensor noise.
+
+## Regression testing
+
+From the repository root, run `python -m unittest discover -s tests -v`. The vacuum-agent test launches the original script in a separate Python process, checks the expected action sequence and final clean state, and fails if the process exceeds five seconds. No additional packages are required. This test covers the default initial state, not every possible environment.
