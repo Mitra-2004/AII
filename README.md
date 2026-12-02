@@ -13,3 +13,5 @@ The environment is deterministic and static. The action selection is reflex-base
 From the repository root, run `python -m unittest discover -s tests -v`. The vacuum-agent test launches the original script in a separate Python process, checks the expected action sequence and final clean state, and fails if the process exceeds five seconds. No additional packages are required. This test covers the default initial state, not every possible environment.
 
 See the [step-by-step state trace](docs/reflex-agent-trace.md) for the default vacuum-agent run and its stopping assumption.
+
+See [environment assumptions and performance limitations](docs/reflex-agent-limitations.md) before extending the agent to changing or noisy environments.
