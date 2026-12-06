@@ -15,3 +15,5 @@ From the repository root, run `python -m unittest discover -s tests -v`. The vac
 See the [step-by-step state trace](docs/reflex-agent-trace.md) for the default vacuum-agent run and its stopping assumption.
 
 See [environment assumptions and performance limitations](docs/reflex-agent-limitations.md) before extending the agent to changing or noisy environments.
+
+For further study, see [bounded simulation extensions](docs/reflex-agent-extension.md) and [static-environment termination reasoning](docs/reflex-agent-termination-proof.md).
