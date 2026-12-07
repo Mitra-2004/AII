@@ -17,3 +17,5 @@ See the [step-by-step state trace](docs/reflex-agent-trace.md) for the default v
 See [environment assumptions and performance limitations](docs/reflex-agent-limitations.md) before extending the agent to changing or noisy environments.
 
 For further study, see [bounded simulation extensions](docs/reflex-agent-extension.md) and [static-environment termination reasoning](docs/reflex-agent-termination-proof.md).
+
+See [PEAS and illustrative performance scoring](docs/reflex-agent-peas.md) for the vacuum agent.
