@@ -21,3 +21,7 @@ For further study, see [bounded simulation extensions](docs/reflex-agent-extensi
 See [PEAS and illustrative performance scoring](docs/reflex-agent-peas.md) for the vacuum agent.
 
 See [environment classification](docs/agent-environment-classification.md) for observability, sequential decisions and static-environment assumptions.
+
+## Reasoning about initial states
+
+For a static two-room environment with accurate sensing, an agent starting in A needs at most three actions to clean both rooms: clean A if needed, move to B if it is dirty, and clean B if needed. This bound assumes global termination checks and counts cleaning and movement as one action each; it is not a bound for dynamic environments.
