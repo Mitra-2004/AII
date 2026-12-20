@@ -25,3 +25,9 @@ See [environment classification](docs/agent-environment-classification.md) for o
 ## Reasoning about initial states
 
 For a static two-room environment with accurate sensing, an agent starting in A needs at most three actions to clean both rooms: clean A if needed, move to B if it is dirty, and clean B if needed. This bound assumes global termination checks and counts cleaning and movement as one action each; it is not a bound for dynamic environments.
+
+## Reusable simulation
+
+Run `python vacuum_simulation.py` for a compact action trace. The `simulate(rooms, start)` function accepts both room states and either starting location, returns a copied final state and action list, and performs no work when both rooms are initially clean. The original `p1.py` demonstration is unchanged.
+
+Run `python -m unittest discover -s tests -v` from the repository root to include coverage of all eight static initial state/location combinations and invalid inputs. The simulator still assumes global knowledge for termination; it does not model new dirt or sensor noise.
