@@ -1,15 +1,19 @@
-# Write  program to solve the tower of hanoi of using recursion.
-def hanoi(n, source, auxilliary, destination):
-    if n == 1:
-        print("Move disk 1 from " , source , "to" , destination)
+"""Tower of Hanoi: move n disks between three distinct pegs."""
+def hanoi(n, source, auxiliary, destination):
+    if type(n) is not int or n < 0:
+        raise ValueError("Disk count must be a non-negative integer.")
+    if n == 0:
         return
-    
-    hanoi(n-1 , source, auxilliary , destination )
-    print("Move disk " , n , "from " , source , "to " , destination )
-    hanoi ( n-1 , auxilliary, source , destination )
+    hanoi(n - 1, source, destination, auxiliary)
+    print(f"Move disk {n} from {source} to {destination}")
+    hanoi(n - 1, auxiliary, source, destination)
 
 
-n=int(input("Enter the number of disks:"))
-hanoi(n,'A','B','C')
-
-    
+if __name__ == "__main__":
+    try:
+        n = int(input("Enter the number of disks: "))
+        if not 0 <= n <= 15:
+            raise ValueError("Choose 0 to 15 disks for this interactive demo.")
+        hanoi(n, "A", "B", "C")
+    except ValueError as error:
+        print(error)
